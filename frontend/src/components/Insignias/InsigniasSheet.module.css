@@ -1,0 +1,87 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 100;
+  display: flex;
+  align-items: flex-end;
+}
+
+.sheet {
+  width: 100%;
+  background: #fff;
+  border-radius: 20px 20px 0 0;
+  padding: 16px 20px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.handle {
+  width: 40px;
+  height: 4px;
+  background: #E5E7EB;
+  border-radius: 2px;
+  align-self: center;
+}
+
+.titulo {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111;
+  margin: 0;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.card {
+  background: #F9FAFB;
+  border-radius: 12px;
+  padding: 14px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.bloqueada {
+  opacity: 0.4;
+}
+
+.emoji {
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nombre {
+  font-size: 0.72rem;
+  color: #111;
+  text-align: center;
+  font-weight: 600;
+}
+
+.descripcion {
+  font-size: 0.65rem;
+  color: #9CA3AF;
+  text-align: center;
+}
+
+.bloqueada {
+  filter: grayscale(100%);
+  opacity: 0.4;
+}
+
+.imagen {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}

@@ -1,0 +1,527 @@
+.wrapper {
+  width: 100%;
+  min-height: 100dvh;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  padding: 36px 28px 28px;
+  box-sizing: border-box;
+  transition: background 0.4s, color 0.4s;
+}
+
+.dark {
+  background: #111;
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.backBtn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 0.5px solid #ddd;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #111;
+}
+
+.dark .backBtn {
+  border-color: #444;
+  color: #fff;
+}
+
+.backBtn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.progBg {
+  flex: 1;
+  height: 4px;
+  background: #eee;
+  border-radius: 99px;
+}
+
+.dark .progBg {
+  background: #333;
+}
+
+.progFill {
+  height: 4px;
+  background: #111;
+  border-radius: 99px;
+  transition: width 0.4s ease;
+}
+
+.dark .progFill {
+  background: #fff;
+}
+
+.stepLabel {
+  font-size: 11px;
+  color: #aaa;
+  letter-spacing: 0.8px;
+  margin-bottom: 4px;
+}
+
+.stepTitle {
+  font-size: 22px;
+  font-weight: 500;
+  color: #111;
+  margin: 0 0 20px;
+  letter-spacing: -0.5px;
+}
+
+.dark .stepTitle {
+  color: #fff;
+}
+
+.stepContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.photoCircle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #f0f0f0;
+  margin: 0 auto 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+}
+
+.dark .photoCircle {
+  background: #222;
+}
+
+.photoBadge {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 22px;
+  height: 22px;
+  background: #111;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 11px;
+}
+
+.dark .photoBadge {
+  background: #fff;
+  color: #111;
+}
+
+.photoHint {
+  font-size: 12px;
+  color: #bbb;
+  text-align: center;
+  margin: 0;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fieldLabel {
+  font-size: 11px;
+  color: #666;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.dark .fieldLabel {
+  color: #aaa;
+}
+
+.fieldInput {
+  width: 100%;
+  padding: 12px 14px;
+  border: 0.5px solid #ddd;
+  border-radius: 10px;
+  background: #fafafa;
+  font-size: 14px;
+  color: #333;
+  box-sizing: border-box;
+}
+
+.dark .fieldInput {
+  background: #1e1e1e;
+  border-color: #333;
+  color: #eee;
+}
+
+.sexRow {
+  display: flex;
+  gap: 8px;
+}
+
+.sexBtn {
+  flex: 1;
+  padding: 11px 4px;
+  border: 0.5px solid #ddd;
+  border-radius: 10px;
+  background: #fafafa;
+  font-size: 12px;
+  color: #555;
+  cursor: pointer;
+}
+
+.dark .sexBtn {
+  background: #1e1e1e;
+  border-color: #333;
+  color: #aaa;
+}
+
+.sexBtn.active {
+  background: #111;
+  color: #fff;
+  border-color: #111;
+}
+
+.dark .sexBtn.active {
+  background: #fff;
+  color: #111;
+  border-color: #fff;
+}
+
+.row2 {
+  display: flex;
+  gap: 12px;
+}
+
+.row2 > div {
+  flex: 1;
+}
+
+.optText {
+  font-size: 12px;
+  color: #bbb;
+  text-align: center;
+  margin: 0;
+}
+
+.themeRow {
+  display: flex;
+  gap: 12px;
+}
+
+.themeBtn {
+  flex: 1;
+  padding: 16px 8px;
+  border: 0.5px solid #ddd;
+  border-radius: 12px;
+  background: #fafafa;
+  font-size: 13px;
+  color: #555;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.dark .themeBtn {
+  background: #1e1e1e;
+  border-color: #333;
+  color: #aaa;
+}
+
+.themeBtn.active {
+  border-color: #111;
+  background: #111;
+  color: #fff;
+}
+
+.dark .themeBtn.active {
+  border-color: #fff;
+  background: #fff;
+  color: #111;
+}
+
+.colorsGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.colorDot {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  margin: 0 auto;
+  position: relative;
+}
+
+.colorDot.selectedColor::after {
+  content: "✓";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.previewBox {
+  border: 0.5px solid #eee;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.dark .previewBox {
+  border-color: #333;
+}
+
+.previewLabel {
+  font-size: 11px;
+  color: #aaa;
+  margin: 0 0 8px;
+  text-align: center;
+}
+
+.miniApp {
+  border-radius: 10px;
+  overflow: hidden;
+  height: 80px;
+  display: flex;
+  flex-direction: column;
+}
+
+.miniHeader {
+  height: 28px;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+}
+
+.miniDot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  margin-left: auto;
+}
+
+.miniBody {
+  flex: 1;
+  padding: 8px 10px;
+  display: flex;
+  align-items: center;
+}
+
+.miniBar {
+  height: 8px;
+  border-radius: 99px;
+  flex: 1;
+  opacity: 0.4;
+}
+
+.contractBox {
+  background: #f7f7f7;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.dark .contractBox {
+  background: #1a1a1a;
+}
+
+.contractText {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.7;
+  font-style: italic;
+  margin: 0;
+}
+
+.dark .contractText {
+  color: #aaa;
+}
+
+.checkRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.checkBox {
+  width: 20px;
+  height: 20px;
+  border: 1.5px solid #111;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  font-size: 12px;
+  font-weight: bold;
+  color: #111;
+}
+
+.dark .checkBox {
+  border-color: #fff;
+  color: #fff;
+}
+
+.checkLabel {
+  font-size: 13px;
+  color: #333;
+}
+
+.dark .checkLabel {
+  color: #ccc;
+}
+
+.signArea {
+  border: 0.5px solid #ddd;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  padding-top: 8px;
+}
+
+.dark .signArea {
+  border-color: #333;
+}
+
+.signHint {
+  font-size: 11px;
+  color: #bbb;
+  text-align: center;
+  margin: 0 0 6px;
+}
+
+.signCanvas {
+  display: block;
+  width: 100%;
+  height: 120px;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.signClear {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  font-size: 11px;
+  color: #aaa;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.nextBtn {
+  width: 100%;
+  padding: 14px;
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.dark .nextBtn {
+  background: #fff;
+  color: #111;
+}
+
+.navDots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.navDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ddd;
+}
+
+.dark .navDot {
+  background: #444;
+}
+
+.navDotActive {
+  background: #111;
+}
+
+.dark .navDotActive {
+  background: #fff;
+}
+
+.warningText {
+  font-size: 12px;
+  color: #F59E0B;
+  margin: 0;
+}
+
+
+.errorBox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff0f0;
+  border: 1.5px solid #ff00007a;
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-top: 6px;
+}
+
+.errorText {
+  font-size: 13px;
+  color: #e21304;
+  margin: 0;
+}
+
+.reminderBox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fffaeb;
+  border: 1.5px solid #e9bf06d3;
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-top: 6px;
+}
+
+.reminderText {
+  font-size: 13px;
+  color: #e9a106;
+  margin: 0;
+}
+
+.photoImg {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}

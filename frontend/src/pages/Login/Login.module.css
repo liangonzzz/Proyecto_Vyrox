@@ -1,0 +1,326 @@
+/* ─── Base ─────────────────────────────────────────────── */
+.wrapper {
+  position: fixed;
+  inset: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  z-index: 10;
+  text-align: left;
+}
+
+/* ─── SECCIÓN 1: Logo ───────────────────────────────────── */
+.sectionLogo {
+  padding: 14px 28px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+ 
+@media (max-height: 700px) {
+  .sectionLogo {
+    padding: 24px 28px 8px;
+  }
+}
+ 
+.logoRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+ 
+.logoName {
+  font-size: 28px;
+  font-weight: 700;
+  font-weight: 500;
+  color: #111;
+  letter-spacing: 1px;
+}
+ 
+.tagline {
+  font-size: 11px;
+  color: #999;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  margin: 0;
+  padding-left: 2px;
+}
+
+.logoImg {
+    width: 42px;
+    height: 42px;
+}
+
+/* ─── SECCIÓN 2: Bienvenido ─────────────────────────────── */
+.sectionHeader {
+  padding: 50px 28px 16px;
+  text-align: left;
+}
+
+@media (max-height: 700px) {
+  .sectionHeader {
+    padding: 12px 28px 10px;
+  }
+}
+
+.title {
+  font-size: clamp(28px, 8vw, 40px);
+  font-weight: 600;
+  color: #111;
+  letter-spacing: 1.3px;
+  margin: 0 0 4px 0;
+  line-height: 1.1;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #888;
+  margin: 0;
+}
+
+/* ─── SECCIÓN 3: Campos ─────────────────────────────────── */
+.sectionFields {
+  padding: 14px 28px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #222;
+  letter-spacing: 0.09em;
+}
+
+.inputWrapper {
+  display: flex;
+  align-items: center;
+  border: 1.5px solid #e2e2e2;
+  border-radius: 13px;
+  background: #fff;
+  transition: border-color 0.2s;
+}
+
+.inputWrapper:focus-within {
+  border-color: #bbb;
+}
+
+.inputIcon {
+  display: flex;
+  align-items: center;
+  padding: 0 10px 0 16px;
+  color: #bbb;
+  flex-shrink: 0;
+}
+
+.input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 15px !important;
+  line-height: normal !important;
+  color: #111;
+  padding: 13px 10px 13px 0;
+  font-family: inherit;
+  width: 100%;
+}
+
+@media (max-height: 700px) {
+  .input {
+    padding: 11px 10px 11px 0;
+  }
+}
+
+.input::placeholder {
+  color: #c5c5c5;
+}
+
+.eyeButton {
+  display: flex;
+  align-items: center;
+  padding: 0 15px 0 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #bbb;
+  transition: color 0.2s;
+}
+
+.eyeButton:hover {
+  color: #666;
+}
+
+/* ─── SECCIÓN 4: Acción ─────────────────────────────────── */
+.sectionAction {
+  padding: 10px 28px 28px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.forgotRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 12px;
+  margin-top: 2px;
+}
+
+.forgotLink {
+  font-size: 13px;
+  color: #555;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.forgotLink:hover {
+  color: #111;
+}
+
+.submitButton {
+  width: 100%;
+  padding: 15px;
+  background: #111;
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  font-size: 16px !important;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  margin-bottom: 8px;
+  line-height: normal !important;
+}
+
+@media (max-height: 700px) {
+  .submitButton {
+    padding: 13px;
+    margin-bottom: 12px;
+  }
+}
+
+.submitButton:hover {
+  background: #2a2a2a;
+}
+
+.submitButton:active {
+  transform: scale(0.985);
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dividerLine {
+  flex: 1;
+  height: 1px;
+  background: #ececec;
+}
+
+.dividerText {
+  font-size: 12px;
+  color: #ccc;
+}
+
+/* ─── SECCIÓN 5: Registro + dots ────────────────────────── */
+.sectionRegister {
+  padding: 16px 28px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+@media (max-height: 700px) {
+  .sectionRegister {
+    padding: 12px 28px 20px;
+    gap: 24px;
+  }
+}
+
+.registerText {
+  font-size: 14px !important;
+  color: #777;
+  margin: 0;
+  text-align: center;
+  line-height: normal !important;
+}
+
+.registerLink {
+  color: #111;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.registerLink:hover {
+  opacity: 0.6;
+}
+
+.dots {
+  display: flex;
+  gap: 7px;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ddd;
+}
+
+.dotActive {
+  background: #111;
+}
+
+
+/* ─── Validaciones de contraseña ───────────────────────── */
+.validations {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin-top: 8px;
+  padding-left: 2px;
+}
+
+.valid {
+  font-size: 12px;
+  color: #4caf50;
+  font-weight: 500;
+}
+
+.invalid {
+  font-size: 12px;
+  color: #ccc;
+  font-weight: 400;
+}
+
+/* ─── Cuadro de error ───────────────────────────────────── */
+.errorBox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff0f0;
+  border: 1.5px solid #f5c2c2;
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-top: 6px;
+}
+
+.errorText {
+  font-size: 13px;
+  color: #c0392b;
+  margin: 0;
+}

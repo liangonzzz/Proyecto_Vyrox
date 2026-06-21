@@ -1,0 +1,93 @@
+.card {
+  background: #fff;
+  border: 1px solid #F3F4F6;
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Dos modelos lado a lado */
+.modelos {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  align-items: flex-start;
+}
+
+.modeloItem {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.modeloLabel {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #9CA3AF;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Hint */
+.hint {
+  font-size: 0.78rem;
+  color: #9CA3AF;
+  text-align: center;
+  margin: 0;
+}
+
+/* Card detalle */
+.detalleCard {
+  background: #F9FAFB;
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.detalleHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.detalleNombre {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.detalleRango {
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+/* Sub-músculos */
+.subList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border-top: 1px solid #E5E7EB;
+  padding-top: 10px;
+}
+
+.subItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.subNombre {
+  font-size: 0.83rem;
+  color: #6B7280;
+}
+
+.subRango {
+  font-size: 0.78rem;
+  font-weight: 500;
+}

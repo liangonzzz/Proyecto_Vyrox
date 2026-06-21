@@ -1,0 +1,286 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 16px;
+  gap: 24px;
+}
+
+/* Avatar */
+.avatarSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.avatarCircle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #7C3AED;
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nombre {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #111;
+  margin: 0;
+}
+
+.username {
+  font-size: 0.85rem;
+  color: #9CA3AF;
+  margin: 0;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  gap: 32px;
+}
+
+.statItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.statValue {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #111;
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: 0.75rem;
+  color: #9CA3AF;
+}
+
+.statRangoImg {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+/* Info list */
+.infoList {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 1.2rem;
+}
+
+.infoRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  background: #F9FAFB;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.infoLabel {
+  font-size: 0.9rem;
+  color: #9CA3AF;
+}
+
+.infoValue {
+  font-size: 0.9rem;
+  color: #111;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.colorDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* ── Bottom Sheet ── */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 100;
+  display: flex;
+  align-items: flex-end;
+}
+
+.sheet {
+  width: 90%;
+  background: #fff;
+  border-radius: 20px 20px 0 0;
+  padding: 16px 20px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sheetHandle {
+  width: 40px;
+  height: 4px;
+  background: #E5E7EB;
+  border-radius: 2px;
+  align-self: center;
+}
+
+.sheetTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111;
+  margin: 0;
+  text-align: center;
+}
+
+/* Ruleta */
+.ruletaWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
+
+.ruletaDisplay {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.ruletaVal {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #111;
+  line-height: 1;
+}
+
+.ruletaUnit {
+  font-size: 1.3rem;
+  color: #9CA3AF;
+  font-weight: 500;
+}
+
+.ruletaTrack {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  padding-bottom: 24px;
+  touch-action: pan-y;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.ruletaCursor {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0.2;
+}
+
+.ruletaTick {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+  width: 6px;
+}
+
+.ruletaLine {
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.ruletaNum {
+  font-size: 0.65rem;
+  color: #9CA3AF;
+  margin-top: 4px;
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+
+.ruletaInput {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #111;
+  line-height: 1;
+  border: none;
+  border-bottom: 2px solid;
+  outline: none;
+  width: 120px;
+  text-align: center;
+  background: transparent;
+}
+
+/* Opciones sexo/color */
+.opcionesList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.opcionItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: #F9FAFB;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  color: #111;
+}
+
+.opcionActive {
+  background: #EDE9FE;
+  font-weight: 600;
+}
+
+.check {
+  margin-left: auto;
+  color: #7C3AED;
+  font-weight: 700;
+}
+
+.colorCircle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+/* Botón confirmar */
+.btnConfirmar {
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: #7C3AED;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+}

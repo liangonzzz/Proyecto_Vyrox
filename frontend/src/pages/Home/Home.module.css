@@ -1,0 +1,135 @@
+/* ── Wrapper principal ── */
+.wrapper {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+/* ── Header ── */
+.header {
+  display: flex;
+  flex-direction: column;
+  padding: 16px 20px 4px;
+  background: #ffffff;
+  border-bottom: 1px solid #f0f0f0;
+  flex-shrink: 0;
+}
+
+.headerTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sectionLogo {
+  display: flex;
+  align-items: center;
+}
+
+.logoRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logoImg {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.logoName {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a1a;
+  letter-spacing: -0.3px;
+}
+
+/* ── Avatar ── */
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #6e6363;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── Screen label ── */
+.screenLabel {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.screenLabelSub {
+  font-size: 12px;
+  color: #aaaaaa;
+  font-weight: 400;
+}
+
+.screenLabelName {
+  font-size: 15px;
+  font-weight: 700;
+  color: #525252;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* ── Contenido ── */
+.content {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* ── Bottom navbar ── */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 8px 0 8px;
+  background: #ffffff;
+  border-top: 1px solid #f0f0f0;
+  flex-shrink: 0;
+}
+
+.navItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 12px;
+  color: #aaaaaa;
+  transition: color 0.2s;
+}
+
+.navItem:hover {
+  color: #7c3aed;
+}
+
+.navItemActive {
+  color: #7c3aed;
+}
+
+.navIcon {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.navLabel {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.1px;
+}

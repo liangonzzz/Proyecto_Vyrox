@@ -1,0 +1,272 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+}
+
+/* Racha */
+.rachaCard {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #FFF7ED;
+  border: 1px solid #FED7AA;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.rachaCardApagada {
+  background: #F9FAFB;
+  border: 1px solid #E5E7EB;
+}
+
+.rachaIcono {
+  font-size: 2rem;
+}
+
+.rachaTexto {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rachaTitulo {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #111;
+  margin: 0;
+}
+
+.rachaSubtitulo {
+  font-size: 0.8rem;
+  color: #9CA3AF;
+  margin: 0;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  border: 1px solid #F3F4F6;
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.cardLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #9CA3AF;
+  letter-spacing: 0.05em;
+  margin: 0 0 12px;
+}
+
+.sectionTitle {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #111;
+  margin: 0 0 12px;
+  text-align: left;
+}
+
+/* Calendario */
+.semanaHeader {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-bottom: 8px;
+}
+
+.diaSemana {
+  text-align: center;
+  font-size: 0.72rem;
+  color: #9CA3AF;
+  font-weight: 600;
+}
+
+.calGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+
+.calDia {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  color: #6B7280;
+  border-radius: 8px;
+}
+
+.calDiaEntrenado {
+  background: #ded7fc;
+  color: #7C3AED;
+  font-weight: 600;
+}
+
+.calDiaHoy {
+  border: 2px solid #7C3AED;
+  color: #7C3AED;
+  font-weight: 700;
+}
+
+.calDiaEntrenadoHoy {
+  background: #EDE9FE;
+  color: #7C3AED;
+  border: 2px solid #7C3AED;
+  font-weight: 700;
+}
+
+/* Fotos */
+.fotosGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.fotoSlot {
+  aspect-ratio: 1;
+  background: #F3F4F6;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.fotoAdd {
+  border: 2px dashed #D1D5DB;
+  background: transparent;
+}
+
+/* Músculos */
+.musculosGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.musculoCard {
+  background: #F9FAFB;
+  border-radius: 12px;
+  padding: 14px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.musculoPos {
+  font-size: 0.7rem;
+  color: #9CA3AF;
+  font-weight: 600;
+}
+
+.musculoEmoji {
+  font-size: 1.5rem;
+}
+
+.musculoNombre {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.musculoSesiones {
+  font-size: 0.7rem;
+  color: #9CA3AF;
+}
+
+.musculoImg {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+/* Insignias */
+.insigniasHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.insigniasHeader .sectionTitle {
+  margin: 0;
+}
+
+.insigniasGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.insigniaCard {
+  background: #F9FAFB;
+  border-radius: 12px;
+  padding: 14px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.insigniaBloqueada {
+  opacity: 0.4;
+}
+
+.insigniaEmoji {
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.insigniaNombre {
+  font-size: 0.72rem;
+  color: #111;
+  text-align: center;
+  font-weight: 500;
+}
+
+.insigniasVacio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 28px 16px;
+}
+
+.insigniasVacioIcono {
+  font-size: 2.5rem;
+  opacity: 0.4;
+}
+
+.insigniasVacioTexto {
+  font-size: 0.85rem;
+  color: #9CA3AF;
+  margin: 0;
+  text-align: center;
+}
+
+.insigniasVacioImg {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  opacity: 0.4;
+  filter: grayscale(100%);
+}
+
+.insigniaImg {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.rachaIcono {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}

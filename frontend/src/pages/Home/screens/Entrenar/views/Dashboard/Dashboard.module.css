@@ -1,0 +1,196 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+}
+
+.intro {
+  font-size: 0.85rem;
+  color: #6B7280;
+  margin: 0;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #F3F4F6;
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cardTitle {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #111;
+  margin: 0;
+}
+
+/* Chips de músculos */
+.chipsGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  flex: 1 1 auto;
+  min-width: 84px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: 1px solid #E5E7EB;
+  background: #fff;
+  color: #111;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.chipActive {
+  background: #EEF2FF;
+  border-color: #6366F1;
+  color: #4338CA;
+}
+
+/* CTA */
+.ctaButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 12px;
+  background: #6366F1;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ctaButton:disabled {
+  background: #E5E7EB;
+  color: #9CA3AF;
+  cursor: not-allowed;
+}
+
+/* Rutinas guardadas */
+.rutinaList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rutinaItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  background: #fdfdfd;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 16px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.rutinaIcon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #EEF2FF;
+  color: #6366F1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.rutinaInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+
+.rutinaNombre {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #111;
+}
+
+.rutinaMeta {
+  font-size: 0.78rem;
+  color: #9CA3AF;
+}
+
+.rutinaChevron {
+  color: #9CA3AF;
+  flex-shrink: 0;
+}
+
+/* Historial */
+.statsRow {
+  display: flex;
+  gap: 10px;
+}
+
+.statBox {
+  flex: 1;
+  background: #F3F4F6;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.statLabel {
+  font-size: 0.7rem;
+  color: #9CA3AF;
+}
+
+.statValue {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #111;
+}
+
+.historialList {
+  display: flex;
+  flex-direction: column;
+}
+
+.historialItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-top: 1px solid #E5E7EB;
+}
+
+.historialInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.historialNombre {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #111;
+}
+
+.historialFecha {
+  font-size: 0.75rem;
+  color: #9CA3AF;
+}
+
+.historialDuracion {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #6B7280;
+}
